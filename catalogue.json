@@ -1,6 +1,6 @@
 {
-  "version": "07034294b24334d48405e7e362d41c938121295a",
-  "generatedAt": "2026-12-20T11:05:19.499Z",
+  "version": "70e4f31200d07bbf0e572b1f3be9f6bd3d9b6b6f8e53f0995bdc664e7860ebee",
+  "generatedAt": "2026-12-20T11:08:58.433Z",
   "itemCount": 120,
   "items": [
     {
@@ -1979,11 +1979,6 @@
       "sha256": "3c4a257a93f5b6fd40606e1f96da42a0211de6c1394118da1b4c07e8ad5221be"
     },
     {
-      "path": "artwork/manifest.json",
-      "size": 6879,
-      "sha256": "ac13f2d2bf68d45cd891b99c6193cd0cbc03818d4e2a04c3e0d786c8637264b0"
-    },
-    {
       "path": "artwork/Women_M00837_page02.png",
       "size": 465730,
       "sha256": "3e12b54bcaf8952d7a4522aa27b872a36f7583cf23ba31a131bdc0fff954fe42"
@@ -2077,6 +2072,11 @@
       "path": "artwork/Women_M00900_page14.png",
       "size": 252681,
       "sha256": "7f2015e54017cf28d06bf72da140f9269338bb1303f659ef87054389ae9d1be4"
+    },
+    {
+      "path": "artwork/manifest.json",
+      "size": 6879,
+      "sha256": "ac13f2d2bf68d45cd891b99c6193cd0cbc03818d4e2a04c3e0d786c8637264b0"
     },
     {
       "path": "pages/01_M00822_P01374-P01375.jpg",
