@@ -1,0 +1,364 @@
+[
+  {
+    "category": "Girls",
+    "main_design": "M00795",
+    "artwork_codes": [
+      "P01343"
+    ],
+    "pdf_page": 2,
+    "image": "Girls_M00795_page02.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00796",
+    "artwork_codes": [
+      "P01344"
+    ],
+    "pdf_page": 3,
+    "image": "Girls_M00796_page03.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00797",
+    "artwork_codes": [
+      "P01345"
+    ],
+    "pdf_page": 4,
+    "image": "Girls_M00797_page04.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00798",
+    "artwork_codes": [
+      "P01346"
+    ],
+    "pdf_page": 5,
+    "image": "Girls_M00798_page05.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00799",
+    "artwork_codes": [
+      "P01347"
+    ],
+    "pdf_page": 6,
+    "image": "Girls_M00799_page06.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00800",
+    "artwork_codes": [
+      "P01348"
+    ],
+    "pdf_page": 7,
+    "image": "Girls_M00800_page07.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00801",
+    "artwork_codes": [
+      "P01466"
+    ],
+    "pdf_page": 8,
+    "image": "Girls_M00801_page08.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00802",
+    "artwork_codes": [
+      "P01349",
+      "E00150"
+    ],
+    "view": "Front",
+    "pdf_page": 9,
+    "image": "Girls_M00802_front_page09.png"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00802",
+    "artwork_codes": [
+      "P01350",
+      "E00151"
+    ],
+    "view": "Back",
+    "pdf_page": 9,
+    "image": "Girls_M00802_back_page09.png"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00862",
+    "artwork_codes": [
+      "P01427"
+    ],
+    "pdf_page": 10,
+    "image": "Girls_M00862_page10.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00863",
+    "artwork_codes": [
+      "P01428"
+    ],
+    "pdf_page": 11,
+    "image": "Girls_M00863_page11.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00864",
+    "artwork_codes": [
+      "P01429"
+    ],
+    "pdf_page": 12,
+    "image": "Girls_M00864_page12.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00865",
+    "artwork_codes": [
+      "P01430"
+    ],
+    "pdf_page": 13,
+    "image": "Girls_M00865_page13.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00866",
+    "artwork_codes": [
+      "P01431"
+    ],
+    "pdf_page": 14,
+    "image": "Girls_M00866_page14.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00867",
+    "artwork_codes": [
+      "P01432"
+    ],
+    "pdf_page": 15,
+    "image": "Girls_M00867_page15.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00868",
+    "artwork_codes": [
+      "P01433"
+    ],
+    "pdf_page": 16,
+    "image": "Girls_M00868_page16.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00869",
+    "artwork_codes": [
+      "P01434"
+    ],
+    "pdf_page": 17,
+    "image": "Girls_M00869_page17.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00870",
+    "artwork_codes": [
+      "P01435"
+    ],
+    "pdf_page": 18,
+    "image": "Girls_M00870_page18.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00883",
+    "artwork_codes": [
+      "P01450"
+    ],
+    "pdf_page": 19,
+    "image": "Girls_M00883_page19.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Girls",
+    "main_design": "M00884",
+    "artwork_codes": [
+      "P01451"
+    ],
+    "pdf_page": 20,
+    "image": "Girls_M00884_page20.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00837",
+    "artwork_codes": [
+      "P01396"
+    ],
+    "pdf_page": 2,
+    "image": "Women_M00837_page02.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00838",
+    "artwork_codes": [
+      "P01397"
+    ],
+    "pdf_page": 3,
+    "image": "Women_M00838_page03.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00839",
+    "artwork_codes": [
+      "P01398"
+    ],
+    "pdf_page": 4,
+    "image": "Women_M00839_page04.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00840",
+    "artwork_codes": [
+      "P01399"
+    ],
+    "pdf_page": 5,
+    "image": "Women_M00840_page05.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00841",
+    "artwork_codes": [
+      "P01400"
+    ],
+    "pdf_page": 6,
+    "image": "Women_M00841_page06.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00842",
+    "artwork_codes": [
+      "P01401"
+    ],
+    "view": "Front",
+    "pdf_page": 7,
+    "image": "Women_M00842_front_page07.png"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00842",
+    "artwork_codes": [
+      "P01476"
+    ],
+    "view": "Back",
+    "pdf_page": 7,
+    "image": "Women_M00842_back_page07.png"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00843",
+    "artwork_codes": [
+      "P01467"
+    ],
+    "view": "Front",
+    "pdf_page": 8,
+    "image": "Women_M00843_front_page08.png"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00843",
+    "artwork_codes": [
+      "P01468"
+    ],
+    "view": "Back",
+    "pdf_page": 8,
+    "image": "Women_M00843_back_page08.png"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00856",
+    "artwork_codes": [
+      "P01418"
+    ],
+    "pdf_page": 9,
+    "image": "Women_M00856_page09.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00858",
+    "artwork_codes": [
+      "P01420"
+    ],
+    "pdf_page": 10,
+    "image": "Women_M00858_page10.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00859",
+    "artwork_codes": [
+      "P01421"
+    ],
+    "view": "Front",
+    "pdf_page": 11,
+    "image": "Women_M00859_front_page11.png"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00859",
+    "artwork_codes": [
+      "P01472"
+    ],
+    "view": "Back",
+    "pdf_page": 11,
+    "image": "Women_M00859_back_page11.png"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00860",
+    "artwork_codes": [
+      "P01422"
+    ],
+    "pdf_page": 12,
+    "image": "Women_M00860_page12.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00861",
+    "artwork_codes": [
+      "P01423"
+    ],
+    "pdf_page": 13,
+    "image": "Women_M00861_page13.png",
+    "view": "Artwork"
+  },
+  {
+    "category": "Women",
+    "main_design": "M00900",
+    "artwork_codes": [
+      "P01424"
+    ],
+    "pdf_page": 14,
+    "image": "Women_M00900_page14.png",
+    "view": "Artwork"
+  }
+]
