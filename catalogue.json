@@ -1,6 +1,6 @@
 {
-  "version": "70e4f31200d07bbf0e572b1f3be9f6bd3d9b6b6f8e53f0995bdc664e7860ebee",
-  "generatedAt": "2026-12-20T11:42:16.735Z",
+  "version": "6d40df8b72eb77cedb4c8ab86e6c4d81b7ad4ee9bc24fcb7d126458381eebe80",
+  "generatedAt": "2026-12-21T08:58:55.007Z",
   "itemCount": 120,
   "items": [
     {
@@ -2080,148 +2080,148 @@
     },
     {
       "path": "pages/01_M00822_P01374-P01375.jpg",
-      "size": 266459,
-      "sha256": "1fa68f138f256ca1db82d6352bb1f7dc2a23a07dcfcc9b52bc71644b4c755e90"
+      "size": 252965,
+      "sha256": "aa345c97149992fc8acad7a60c4772859207f602615e5dc95062cb5863b2cd80"
     },
     {
       "path": "pages/02_M00823_P01376-P01377.jpg",
-      "size": 295901,
-      "sha256": "514d9bfcb2109b705970306231618e1f20e131ac577385d749a6382b5152d287"
+      "size": 283291,
+      "sha256": "d3c1bf27afc3cf3724a4a20c70b7e1e5025a5146e2974bebc57d69fbda32ca14"
     },
     {
       "path": "pages/03_M00824_P01378-P01379.jpg",
-      "size": 300970,
-      "sha256": "7a468b257ce392dc966264bd38b42109234a855f0f655a69da2093ff36a056e9"
+      "size": 284996,
+      "sha256": "e0fcd304835fcc924d9ff3b0ce79924070f3d912c673542ac4b154c209e52374"
     },
     {
       "path": "pages/04_M00825_P01380-P01381.jpg",
-      "size": 306932,
-      "sha256": "953b9dc533f311eca73279f210094a2493d6a9363e797aafc1b329b6254c29b1"
+      "size": 291768,
+      "sha256": "c126a295e9028dccd98ae0defe6859a01ddfb257ab80aaef4e08bbb05d2eb02f"
     },
     {
       "path": "pages/05_M00826_P01382-P01383.jpg",
-      "size": 252788,
-      "sha256": "707bc156320ea9df237b41e13fae17127b0c0f1f0fd88d29941864f154f7e99d"
+      "size": 230149,
+      "sha256": "611624f18215c0b3c29b50fa3afe59a8375340c8f994b74446aba270dd28e5ee"
     },
     {
       "path": "pages/06_M00827_P01384.jpg",
-      "size": 310107,
-      "sha256": "3367b271a465438a21c2d895da8da8bbc762a33fabbcca5c8898d289494f9e1b"
+      "size": 287372,
+      "sha256": "dc768c7dcc8a3740abc4e24379c2b4fb5a1f8fb3c264376dd3d84444bf105c90"
     },
     {
       "path": "pages/07_M00828_P01385.jpg",
-      "size": 258294,
-      "sha256": "af3ded08bbba38447d2b9f2b6240632aff60f78ababdd1e71e90fe885c8a715c"
+      "size": 242596,
+      "sha256": "fc47bbb727ed2ad8480ee9117284c30de185ecadf31d3e264a291c1d6936a14f"
     },
     {
       "path": "pages/08_M00829_P01386.jpg",
-      "size": 255638,
-      "sha256": "6478a0427c173551ff8d5017452432cd529a5c79695c1dfcf1b9eb947fa027c9"
+      "size": 237237,
+      "sha256": "8b0815a7559d977fdb7a0999e8e38155fabc4e39f825049093228894cf93e4a0"
     },
     {
       "path": "pages/09_M00830_P01387.jpg",
-      "size": 238471,
-      "sha256": "593d6a858748d82ea5c42cfe6c4e8a083fdad7056231f7359f0196dcdeba2d5b"
+      "size": 219346,
+      "sha256": "273742bf872ba98780548495459dd603a0622baa65cbb49c9ce78c583bfa2062"
     },
     {
       "path": "pages/10_M00831_P01388.jpg",
-      "size": 322063,
-      "sha256": "bab17ccdf41f0def8f09d3dbe6ee6bc1178a623b9552488efe0fe9e86268924b"
+      "size": 300602,
+      "sha256": "bff8f932438fd7ae3e5fe0d57f64df8e23c4e27e89e8eb5a680979dd504406ce"
     },
     {
       "path": "pages/11_M00832_P01389.jpg",
-      "size": 278365,
-      "sha256": "657e6983f8c802a343a5992de9582d7cd4e0af2596f8d6c3a406f25c60621ff8"
+      "size": 266986,
+      "sha256": "b4e3985d6378e4df2b1b85bea9a889edbebc3170bbd0e5f38f7eec4b7a34c48c"
     },
     {
       "path": "pages/12_M00833_P01390.jpg",
-      "size": 253465,
-      "sha256": "65858210a1774306473a2c6b044b8923553351cdc7953f778b3f2a8095718d76"
+      "size": 235566,
+      "sha256": "4e4fe223f9dc22e25892200b9c1513da21fe0ba326feb36af5cadee3623aadc5"
     },
     {
       "path": "pages/13_M00834_P01391-P01392.jpg",
-      "size": 263707,
-      "sha256": "228ce2deeb01842fb05def71f79d8ce01d96de184eeeca66f233c0fa03f89f93"
+      "size": 246808,
+      "sha256": "98b43ca979237f1d410d73c0616aac883c502642840aba4ee59a510d1d70a19b"
     },
     {
       "path": "pages/14_M00835_P01393-P01394.jpg",
-      "size": 286199,
-      "sha256": "a1180097879332cf8c2b33f429ce4be059b69400f2aded3b3a13508013fd8e60"
+      "size": 263911,
+      "sha256": "5584a4b188352fd4674182e3afdc0a9841dfa7b867f0af9665302737ca2bff9a"
     },
     {
       "path": "pages/15_M00836_P01395.jpg",
-      "size": 340851,
-      "sha256": "81dee00520ab4b6d528e813e25f85ca7a1b4d987a0c1885a0850e543df4306b8"
+      "size": 323185,
+      "sha256": "36e408be7df464d12326bfd92037aa51e993cc7e43310f2cebbf973ad24f46fa"
     },
     {
       "path": "pages/16_M00897_P01469-P01470.jpg",
-      "size": 280809,
-      "sha256": "575c0a0a034b657bbf230ddbdaac8bc0ed495d9a95ceba32712d149bb2413b42"
+      "size": 266970,
+      "sha256": "3fe9817114d6c1c911c80bd7016367b386c7f9f2d365ec4d74188c90697ad7f1"
     },
     {
       "path": "pages/17_M00844_P01403.jpg",
-      "size": 284242,
-      "sha256": "2cfe5b12fc404a4549fe14703b271cf0ad89fb8956b8a1d8d422e5a06cb5a593"
+      "size": 266051,
+      "sha256": "2bf7f26a2fe386d48777a022ff6f84b9316579baea52d56426212cb9457c09f9"
     },
     {
       "path": "pages/18_M00845_P01404.jpg",
-      "size": 254393,
-      "sha256": "1dbfe6fa9217b3d8efcc0647bd4fc7536fa491241c7eecef520a1dd49be6f92e"
+      "size": 240302,
+      "sha256": "7b779d202dfeb6a462f3a04083b4914abbc10532c798769ceeba38ec044d4ce4"
     },
     {
       "path": "pages/19_M00846_P01405-P01406.jpg",
-      "size": 233440,
-      "sha256": "f4ec1bb4bd8ac9dde19656d29f27cbeaba399542432c699f09219de17eaa243c"
+      "size": 225675,
+      "sha256": "777979c0b298303f7ee91c56764b06fd7f9f3b2d3ba20480a204dd936d0fc178"
     },
     {
       "path": "pages/20_M00847_P01407.jpg",
-      "size": 330660,
-      "sha256": "b6db2ff420043a7541475967e482176d4fe914c9215bcd034536d149a0845e39"
+      "size": 311879,
+      "sha256": "24e43a1d2ce4edd59e005ece7947900566331d07ae573418986d11fa8ab31537"
     },
     {
       "path": "pages/21_M00848_P01408.jpg",
-      "size": 256303,
-      "sha256": "2d24b78808e703bdd001b7c5b903d02e4d43c1156d40eb2248837ed12890aa74"
+      "size": 230799,
+      "sha256": "f481bb21139e160b9411c9fa5f3d58f8e60fedf66a5fdf007362f4d5a22677b8"
     },
     {
       "path": "pages/22_M00849_P01409.jpg",
-      "size": 247917,
-      "sha256": "7cfd6244920710e25604f6ba5e514dcb7a730c09f2d761350bcc74e687461a84"
+      "size": 239237,
+      "sha256": "847b660fce6d4563640cb0ae50d843a4f12f1ae354dac3c6e952b81c20ca2634"
     },
     {
       "path": "pages/23_M00850_P01410.jpg",
-      "size": 246976,
-      "sha256": "77fd4ca53d58f7b11a63b1d342ba71e2f2c28e296614f7e2e7740df0825a3c9d"
+      "size": 223700,
+      "sha256": "b33f3ddeac0e034df4d06ca062c26981d232de3cdd0cf82ea09c3eaf94648a5c"
     },
     {
       "path": "pages/24_M00851_P01411.jpg",
-      "size": 302103,
-      "sha256": "942fb51090df8f90e68b508aee68f5ef8cd2bc3bf942c5c05114b7a3c2a8e982"
+      "size": 279214,
+      "sha256": "5b2e0b733a0593996811879283919168b3f97c35612c4e5005766edc945bbeb3"
     },
     {
       "path": "pages/25_M00852_P01412.jpg",
-      "size": 283358,
-      "sha256": "6a7122172619c463e59b36efd8a09fadf3e9363960bea81052c89ae7e8f275c1"
+      "size": 257343,
+      "sha256": "b4f21ec9a08fd7c377ad9419e95ff2630b4b53c0645467beab0351d765cde5fa"
     },
     {
       "path": "pages/26_M00853_P01413.jpg",
-      "size": 338683,
-      "sha256": "9ebb6a91731e84221fc69ff9ec6f1f7410d214814c2b8fd8fa1f19e65e5e662a"
+      "size": 319992,
+      "sha256": "bb5cdd613f1c496e8034c3e7cb4fa29214564d5a7ee6d301833e07db2abdec14"
     },
     {
       "path": "pages/27_M00854_P01414-P01415.jpg",
-      "size": 259161,
-      "sha256": "4cff9b10404be12a2dc4de279e785d9b47b6b3acc64bd8ff296cfd532534f3f7"
+      "size": 244890,
+      "sha256": "dd478a698ee9366a0521c430bc40bb75faef2e9bfaf1320c8e04f1c7f013ffe2"
     },
     {
       "path": "pages/28_M00855_P01416-P01417.jpg",
-      "size": 298548,
-      "sha256": "a775b3f2b43b188336a1047c5feb733a7b0dd163fbb189eb9529a7863b704564"
+      "size": 287635,
+      "sha256": "8d592846dd8e53ea6f5721e8c06af97f9a1c609853f45c9428eb75470018b58f"
     },
     {
       "path": "pages/29_M00857_P01419-P01471.jpg",
-      "size": 305255,
-      "sha256": "04469c34dd376d30a32cae59c0877bab956d4bc303d8ac2a7289d48239e4ad16"
+      "size": 288579,
+      "sha256": "2d6d69d8d684c64e94c0331950e7845d22ca37e3d21899d8ee7662eb7b570522"
     },
     {
       "path": "pages/AW27_Girls_page03.jpg",
